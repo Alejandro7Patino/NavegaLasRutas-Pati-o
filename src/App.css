@@ -1,0 +1,148 @@
+:root{
+  --bg: #f8f5f0;
+  --accent: #cc997e;
+  --card: #eedcd0;
+  --muted: #8b6f4e;
+  --green: #99bc85;
+  --text: #333;
+}
+
+*{box-sizing: border-box;}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+nav.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--accent);
+  padding: 0.8rem 1.5rem;
+}
+
+.logo {
+  font-size: 1.4rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.nav-links a.active {
+  background: rgba(255,255,255,0.15);
+  box-shadow: inset 0 -3px 0 rgba(255,255,255,0.06);
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 1.5rem auto;
+  padding: 1rem;
+}
+
+.item-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 1rem;
+}
+
+.item-card {
+  background: var(--card);
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.item-card h3{margin:0 0 0.5rem 0;}
+.item-card p{margin:0 0.75rem 0.5rem 0;}
+
+.detail-btn {
+  display: inline-block;
+  background-color: var(--muted);
+  color: white;
+  padding: 0.45rem 0.8rem;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.item-detail {
+  background: #fff;
+  padding: 1.2rem;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.item-count {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  justify-content: center;
+}
+
+.item-count button {
+  padding: 0.45rem 0.65rem;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.add-btn {
+  background-color: var(--green);
+  color: white;
+  padding: 0.5rem 0.9rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem 0;
+  color: #666;
+}
+
+.header-row {
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width:600px){
+  .nav-links{display:none;}
+  .container{padding:0.5rem;}
+}
